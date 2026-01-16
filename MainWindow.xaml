@@ -1,0 +1,18 @@
+﻿<Window x:Name="Smartro_Control" x:Class="SMTWpfApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:SMTWpfApp"
+        mc:Ignorable="d"
+        Title="Smartro" Height="450" Width="800">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="353*"/>
+            <ColumnDefinition Width="47*"/>
+        </Grid.ColumnDefinitions>
+        <TextBox x:Name="CurMessage" HorizontalAlignment="Left" Height="272" Margin="30,114,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="734" Grid.ColumnSpan="2" FontSize="16"/>
+        <Label Content="현재 상태" HorizontalAlignment="Left" Margin="30,42,0,0" VerticalAlignment="Top" Grid.ColumnSpan="2" Height="42" Width="734" FontSize="20" FontWeight="Bold"/>
+
+    </Grid>
+</Window>
